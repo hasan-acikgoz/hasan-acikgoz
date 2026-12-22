@@ -147,6 +147,220 @@
   }
 
   /* ========================================================================
+     TÜRK CUMHURİYETLERİ VE İKİ DEVLET (TÜRKİYE–TÜRKMENİSTAN) BAYRAKLARI
+     ======================================================================== */
+  const TURKIC_FLAGS = [
+    {
+      code: "tr",
+      name: "Türkiye",
+      featured: true,
+      svg: `
+        <rect width="90" height="60" fill="#E30A17"/>
+        <circle cx="34" cy="30" r="14.5" fill="#FFFFFF"/>
+        <circle cx="37.8" cy="30" r="11.6" fill="#E30A17"/>
+        <polygon fill="#FFFFFF" points="48.3,30 52.58,28.61 52.58,24.1 55.23,27.75 59.52,26.36 56.87,30 59.52,33.64 55.23,32.25 52.58,35.9 52.58,31.39"/>
+      `
+    },
+    {
+      code: "tm",
+      name: "Türkmenistan",
+      featured: true,
+      svg: `
+        <rect width="90" height="60" fill="#00843D"/>
+        <rect x="11" y="0" width="15" height="60" fill="#D22630"/>
+        <g stroke="#FFFFFF" stroke-width="0.6">
+          <polygon points="18.5,3 23.5,6.5 18.5,10 13.5,6.5" fill="#F4C430"/>
+          <polygon points="18.5,13 23.5,16.5 18.5,20 13.5,16.5" fill="#FFFFFF"/>
+          <polygon points="18.5,23 23.5,26.5 18.5,30 13.5,26.5" fill="#F4C430"/>
+          <polygon points="18.5,33 23.5,36.5 18.5,40 13.5,36.5" fill="#FFFFFF"/>
+          <polygon points="18.5,43 23.5,46.5 18.5,50 13.5,46.5" fill="#F4C430"/>
+        </g>
+        <circle cx="18.5" cy="6.5" r="1.4" fill="#D22630"/>
+        <circle cx="18.5" cy="16.5" r="1.4" fill="#00843D"/>
+        <circle cx="18.5" cy="26.5" r="1.4" fill="#D22630"/>
+        <circle cx="18.5" cy="36.5" r="1.4" fill="#00843D"/>
+        <circle cx="18.5" cy="46.5" r="1.4" fill="#D22630"/>
+        <path d="M14,55 Q18.5,52.5 23,55" fill="none" stroke="#F4C430" stroke-width="1.3"/>
+        <circle cx="47.5" cy="18.5" r="7.5" fill="#FFFFFF"/>
+        <circle cx="44.8" cy="16.8" r="6.3" fill="#00843D"/>
+        <g fill="#FFFFFF">
+          <circle cx="34.5" cy="11.5" r="1.5"/>
+          <circle cx="39.2" cy="10.2" r="1.5"/>
+          <circle cx="32.2" cy="16.2" r="1.5"/>
+          <circle cx="36.8" cy="16.0" r="1.5"/>
+          <circle cx="34.8" cy="20.8" r="1.5"/>
+        </g>
+      `
+    },
+    {
+      code: "az",
+      name: "Azerbaycan",
+      featured: false,
+      svg: `
+        <rect width="90" height="20" y="0" fill="#00B5E2"/>
+        <rect width="90" height="20" y="20" fill="#EF3340"/>
+        <rect width="90" height="20" y="40" fill="#509E2F"/>
+        <circle cx="42" cy="30" r="7.2" fill="#FFFFFF"/>
+        <circle cx="44.2" cy="30" r="5.8" fill="#EF3340"/>
+        <polygon fill="#FFFFFF" points="55.2,30 52.86,30.69 54.03,32.83 51.89,31.66 51.2,34 50.51,31.66 48.37,32.83 49.54,30.69 47.2,30 49.54,29.31 48.37,27.17 50.51,28.34 51.2,26 51.89,28.34 54.03,27.17 52.86,29.31"/>
+      `
+    },
+    {
+      code: "kz",
+      name: "Kazakistan",
+      featured: false,
+      svg: `
+        <rect width="90" height="60" fill="#00AFCA"/>
+        <g fill="#FEC50C">
+          <rect x="5" y="4" width="2.2" height="52" rx="1"/>
+          <rect x="8.5" y="7" width="3.5" height="5" rx="1"/>
+          <rect x="8.5" y="16" width="3.5" height="5" rx="1"/>
+          <rect x="8.5" y="25" width="3.5" height="5" rx="1"/>
+          <rect x="8.5" y="34" width="3.5" height="5" rx="1"/>
+          <rect x="8.5" y="43" width="3.5" height="5" rx="1"/>
+          <circle cx="50" cy="26" r="7.2"/>
+          <g stroke="#FEC50C" stroke-width="1.3">
+            <line x1="50" y1="14" x2="50" y2="17"/>
+            <line x1="50" y1="35" x2="50" y2="38"/>
+            <line x1="38" y1="26" x2="41" y2="26"/>
+            <line x1="59" y1="26" x2="62" y2="26"/>
+            <line x1="41.5" y1="17.5" x2="43.8" y2="19.8"/>
+            <line x1="56.2" y1="32.2" x2="58.5" y2="34.5"/>
+            <line x1="58.5" y1="17.5" x2="56.2" y2="19.8"/>
+            <line x1="43.8" y1="32.2" x2="41.5" y2="34.5"/>
+          </g>
+          <path d="M33,38 Q42,45 50,41 Q58,45 67,38 Q59,49 50,45 Q41,49 33,38 Z"/>
+        </g>
+      `
+    },
+    {
+      code: "kg",
+      name: "Kırgızistan",
+      featured: false,
+      svg: `
+        <rect width="90" height="60" fill="#E8112D"/>
+        <g stroke="#FFEF00" stroke-width="1.5">
+          <line x1="45" y1="11" x2="45" y2="49"/>
+          <line x1="26" y1="30" x2="64" y2="30"/>
+          <line x1="31.5" y1="16.5" x2="58.5" y2="43.5"/>
+          <line x1="58.5" y1="16.5" x2="31.5" y2="43.5"/>
+          <line x1="37" y1="12.5" x2="53" y2="47.5"/>
+          <line x1="53" y1="12.5" x2="37" y2="47.5"/>
+          <line x1="27.5" y1="22" x2="62.5" y2="38"/>
+          <line x1="62.5" y1="22" x2="27.5" y2="38"/>
+        </g>
+        <circle cx="45" cy="30" r="11.5" fill="#FFEF00"/>
+        <circle cx="45" cy="30" r="9.3" fill="#E8112D"/>
+        <path d="M38,24 Q45,30 52,36 M38,36 Q45,30 52,24" fill="none" stroke="#FFEF00" stroke-width="1.6"/>
+        <path d="M40.5,22.2 Q45,28 49.5,22.2 M40.5,37.8 Q45,32 49.5,37.8" fill="none" stroke="#FFEF00" stroke-width="1.2"/>
+      `
+    },
+    {
+      code: "uz",
+      name: "Özbekistan",
+      featured: false,
+      svg: `
+        <rect width="90" height="19" y="0" fill="#0099B5"/>
+        <rect width="90" height="1.6" y="19" fill="#CE1126"/>
+        <rect width="90" height="18.8" y="20.6" fill="#FFFFFF"/>
+        <rect width="90" height="1.6" y="39.4" fill="#CE1126"/>
+        <rect width="90" height="19" y="41" fill="#1EB53A"/>
+        <circle cx="13" cy="9.5" r="5.5" fill="#FFFFFF"/>
+        <circle cx="15" cy="9.5" r="4.5" fill="#0099B5"/>
+        <g fill="#FFFFFF">
+          <circle cx="30" cy="5.2" r="1.1"/><circle cx="34.5" cy="5.2" r="1.1"/><circle cx="39" cy="5.2" r="1.1"/>
+          <circle cx="25.5" cy="9.5" r="1.1"/><circle cx="30" cy="9.5" r="1.1"/><circle cx="34.5" cy="9.5" r="1.1"/><circle cx="39" cy="9.5" r="1.1"/>
+          <circle cx="21" cy="13.8" r="1.1"/><circle cx="25.5" cy="13.8" r="1.1"/><circle cx="30" cy="13.8" r="1.1"/><circle cx="34.5" cy="13.8" r="1.1"/><circle cx="39" cy="13.8" r="1.1"/>
+        </g>
+      `
+    },
+    {
+      code: "kktc",
+      name: "KKTC",
+      featured: false,
+      svg: `
+        <rect width="90" height="60" fill="#FFFFFF"/>
+        <rect width="90" height="6" y="6" fill="#E30A17"/>
+        <rect width="90" height="6" y="48" fill="#E30A17"/>
+        <circle cx="39" cy="30" r="10.2" fill="#E30A17"/>
+        <circle cx="42" cy="30" r="8.2" fill="#FFFFFF"/>
+        <polygon fill="#E30A17" points="48.9,30 52.08,28.97 52.08,25.63 54.04,28.33 57.22,27.3 55.26,30 57.22,32.7 54.04,31.67 52.08,34.37 52.08,31.03"/>
+      `
+    }
+  ];
+
+  function renderFlagSvg(flag, sizeClass) {
+    return `<svg class="flag-svg ${sizeClass || ""}" viewBox="0 0 90 60" role="img" aria-label="${esc(flag.name)} Bayrağı">${flag.svg}</svg>`;
+  }
+
+  function renderTurkicBand() {
+    const tr = TURKIC_FLAGS[0];
+    const tm = TURKIC_FLAGS[1];
+    return `
+      <section class="turkic-band" aria-label="Türk Cumhuriyetleri ve İki Devlet Türkiye–Türkmenistan">
+        <div class="container turkic-layout">
+          <div class="twin-states-card">
+            <span class="eyebrow">İki Devlet • Gönül ve Bilim Köprüsü</span>
+            <div class="twin-states-flags">
+              <div class="twin-flag-box">
+                ${renderFlagSvg(tr, "flag-svg-lg")}
+                <span>Türkiye</span>
+              </div>
+              <span class="twin-divider" aria-hidden="true">✦</span>
+              <div class="twin-flag-box">
+                ${renderFlagSvg(tm, "flag-svg-lg")}
+                <span>Türkmenistan</span>
+              </div>
+            </div>
+            <h2 class="twin-states-title">Türkiye – Türkmenistan</h2>
+            <p class="twin-states-sub">
+              Mahtumkulu Firaki, Dövletmemmet Azadi ve çağdaş Türkmen edebiyatı ekseninde ortak dil, kültür ve değerler köprüsü.
+            </p>
+          </div>
+
+          <div class="republics-panel">
+            <div class="republics-head">
+              <div>
+                <span class="eyebrow">Türk Dünyası</span>
+                <h2>Bağımsız Türk Cumhuriyetleri</h2>
+              </div>
+              <span class="pill pill-brass">Ortak Dil • Ortak Bellek</span>
+            </div>
+            <div class="republics-grid">
+              ${TURKIC_FLAGS.map(
+                (f) => `
+                <div class="flag-item ${f.featured ? "is-featured" : ""}" title="${esc(f.name)}">
+                  ${renderFlagSvg(f)}
+                  <span class="flag-label">${esc(f.name)}</span>
+                </div>
+              `
+              ).join("")}
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  function renderFooterFlags() {
+    const el = document.getElementById("footer-flags-bar");
+    if (!el) return;
+    el.innerHTML = `
+      <span class="footer-flags-label">İki Devlet: Türkiye – Türkmenistan • Türk Cumhuriyetleri</span>
+      <div class="footer-flags-list">
+        ${TURKIC_FLAGS.map(
+          (f) => `
+          <span class="footer-flag-chip ${f.featured ? "is-featured" : ""}">
+            ${renderFlagSvg(f, "flag-svg-sm")}
+            <span>${esc(f.name)}</span>
+          </span>
+        `
+        ).join("")}
+      </div>
+    `;
+  }
+
+  /* ========================================================================
      1. ANA SAYFA
      ======================================================================== */
   function renderHome() {
@@ -205,6 +419,8 @@
             .join("")}
         </div>
       </section>
+
+      ${renderTurkicBand()}
 
       <section class="section">
         <div class="container">
@@ -1313,5 +1529,6 @@
 
   initTheme();
   applyReaderFontSize();
+  renderFooterFlags();
   render();
 })();
